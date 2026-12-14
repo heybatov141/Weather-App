@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App | Yusif</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="img">
+        <img src="image.png" alt="Weather Now">
+      </div>
+      <div class="units">
+        <button class="units_btn">⚙️ Units (°C)</button>
+      </div>
+    </div>
+
+    <div class="main">
+      <h1>How's the sky looking today?</h1>
+      <div class="place_search">
+        <input type="search" class="input_search" placeholder="Search for a city or district in Azerbaijan (e.g. Khatai, Ganja)...">
+        <button class="search_btn">Search</button>
+      </div>
+      <p class="error_msg" style="color: #ff6b6b; margin-top: 10px; font-size: 14px; display: none;"></p>
+    </div>
+
+    <!-- Двухколоночная сетка: слева основная погода, справа почасовой прогноз -->
+    <div class="dashboard_grid">
+      <div class="main_2">
+        <div class="city">
+          <div>
+            <h3>Baku, AZ</h3>
+            <p>Loading date...</p>
+          </div>
+          <div class="city_weather_right">
+            <span class="current_icon">⛅</span>
+            <span class="current_temp">--°</span>
+          </div>
+        </div>
+
+        <div class="grid_feiling">
+          <div class="feels_like">
+            <span>--°</span>
+          </div>
+          <div class="humidity">
+            <span>-- %</span>
+          </div>
+          <div class="wind">
+            <span>-- km/h</span>
+          </div>
+          <div class="precipitation">
+            <span>-- mm</span>
+          </div>
+        </div>
+
+        <div class="daily_forecast">
+          <p>Daily forecast</p>
+          <div class="week_days_grid"></div>
+        </div>
+      </div>
+
+      <!-- Правая панель: Почасовой прогноз -->
+      <div class="hourly_forecast">
+        <div class="hourly_header">
+          <h3>Hourly forecast</h3>
+          <select class="day_select"></select>
+        </div>
+        <div class="hourly_list"></div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
